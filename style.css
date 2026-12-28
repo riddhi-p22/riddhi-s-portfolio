@@ -1,21 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Gaegu&family=Pacifico&display=swap');
+
 body{
-    background-color: white;
-    color:black;
+    background-color: #fff0f5;
+    color: #5c3a58;
     text-align:center;
     transition:0.5s;
+    font-family:Quicksand;
 }
 
 .dark{
     background-color: black;
-    color:white;
+    color:#fff0f5 ;
     transition: 0.5s;
     .card{
     border-color:white;
+    background-color:black;
     }
+
+
+}
+
+#themeBtn{
+    background-color: pink;
+    border-style:solid;
+    border-radius:4px;
+    border-color:pink;
+    width:100px;
+    height:30px;
+    color:white;
+    font-style:italic;
+    font-weight:bold;
+    margin-left:0px;
+
 }
 
 .card{
-    background-color: rgb(119, 99, 133);
+    background-color: rgb(233, 241, 245);
     border-color: black;
     border-style: solid;
     border-radius: 24px;
@@ -23,7 +44,7 @@ body{
     height:50px;
     text-align:center;
     margin-left:500px;
-    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-family:Pacifico;
     padding-top:50px;
     padding-bottom:30px;
     margin-right:500px;
@@ -31,6 +52,9 @@ body{
 
 }
 
+.card:hover{
+    transform:translateY(-5px;)
+}
 #projects{
     display:flex;
     justify-content: center;
